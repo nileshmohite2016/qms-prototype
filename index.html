@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Integrity QMS v7 — Medisol Lifescience</title>
+<title>Integrity QMS v7 — Fax Pharma</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -395,13 +395,13 @@ select.field-input{cursor:pointer}
       <div class="name">Integrity<span>QMS</span></div>
     </div>
     <div class="login-title">Sign in to your workspace</div>
-    <div class="login-sub">Medisol Lifescience · LabWare 8 integrated</div>
+    <div class="login-sub">Fax Pharma · LabWare 8 integrated</div>
     <div class="login-roles">
-      <button class="login-role-btn" onclick="login('analyst')"><div class="avatar analyst">RP</div><div class="login-role-info"><div class="login-role-name">Raushan Prasad</div><div class="login-role-title">QC Officer · Analyst</div></div></button>
-      <button class="login-role-btn" onclick="login('reviewer')"><div class="avatar reviewer">GS</div><div class="login-role-info"><div class="login-role-name">Ganesh Salve</div><div class="login-role-title">QC Executive · Reviewer</div></div></button>
-      <button class="login-role-btn" onclick="login('qcm')"><div class="avatar qcm">VP</div><div class="login-role-info"><div class="login-role-name">Vijay Patel</div><div class="login-role-title">Asst. QC Manager</div></div></button>
-      <button class="login-role-btn" onclick="login('qam')"><div class="avatar qam">NP</div><div class="login-role-info"><div class="login-role-name">Nilesh Patil</div><div class="login-role-title">QA Manager</div></div></button>
-      <button class="login-role-btn auditor-btn" onclick="login('auditor')"><div class="avatar auditor">CI</div><div class="login-role-info"><div class="login-role-name">CDSCO Inspector</div><div class="login-role-title">Regulatory Auditor</div></div></button>
+      <button class="login-role-btn" onclick="login('analyst')"><div class="avatar analyst">OB</div><div class="login-role-info"><div class="login-role-name">Oliver Bennett</div><div class="login-role-title">QC Officer · Analyst</div></div></button>
+      <button class="login-role-btn" onclick="login('reviewer')"><div class="avatar reviewer">TC</div><div class="login-role-info"><div class="login-role-name">Thomas Clarke</div><div class="login-role-title">QC Executive · Reviewer</div></div></button>
+      <button class="login-role-btn" onclick="login('qcm')"><div class="avatar qcm">JH</div><div class="login-role-info"><div class="login-role-name">Julian Hartley</div><div class="login-role-title">Asst. QC Manager</div></div></button>
+      <button class="login-role-btn" onclick="login('qam')"><div class="avatar qam">AW</div><div class="login-role-info"><div class="login-role-name">Adrian Whitmore</div><div class="login-role-title">QA Manager</div></div></button>
+      <button class="login-role-btn auditor-btn" onclick="login('auditor')"><div class="avatar auditor">MI</div><div class="login-role-info"><div class="login-role-name">MHRA Inspector</div><div class="login-role-title">Regulatory Auditor</div></div></button>
     </div>
     <div class="login-foot"><strong>v7</strong> · every link clickable · notifications functional · expiry tracking</div>
   </div>
@@ -427,8 +427,8 @@ select.field-input{cursor:pointer}
 
   <div class="workspace-card">
     <div class="workspace-label">Workspace</div>
-    <div class="workspace-name">Medisol Lifescience</div>
-    <div class="workspace-meta">Valsad · 21 CFR · EU-GMP</div>
+    <div class="workspace-name">Fax Pharma</div>
+    <div class="workspace-meta">Slough · 21 CFR · EU-GMP / MHRA</div>
   </div>
 
   <div class="lims-status-card" onclick="goto('integrations',document.querySelector('[data-screen=integrations]'))">
@@ -520,9 +520,9 @@ select.field-input{cursor:pointer}
 
   <div class="sidebar-footer">
     <div class="user-card">
-      <div class="avatar" id="user-avatar">RP</div>
+      <div class="avatar" id="user-avatar">OB</div>
       <div class="user-info">
-        <div class="user-name" id="user-name">Raushan Prasad</div>
+        <div class="user-name" id="user-name">Oliver Bennett</div>
         <div class="user-title" id="user-title">QC Officer · Analyst</div>
       </div>
     </div>
@@ -537,7 +537,7 @@ select.field-input{cursor:pointer}
 <main class="main">
   <div class="topbar">
     <div class="breadcrumb" id="bc">
-      <a class="crumb-link" onclick="goto('dashboard',document.querySelector('[data-screen=dashboard]'))">Medisol</a>
+      <a class="crumb-link" onclick="goto('dashboard',document.querySelector('[data-screen=dashboard]'))">Fax Pharma</a>
       <span class="sep">/</span>
       <span class="current">Dashboard</span>
     </div>
@@ -571,14 +571,14 @@ select.field-input{cursor:pointer}
         <div class="auditor-alert-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg></div>
         <div class="auditor-alert-body">
           <div class="auditor-alert-title"><span class="live-dot"></span>Regulatory inspection in progress</div>
-          <div class="auditor-alert-msg"><strong>CDSCO Inspector</strong> signed in · Currently reviewing <strong>M22031</strong></div>
+          <div class="auditor-alert-msg"><strong>MHRA Inspector</strong> signed in · Currently reviewing <strong>M22031</strong></div>
         </div>
         <button class="btn btn-sm" onclick="goto('observations',document.querySelector('[data-screen=observations]'))">View Activity</button>
       </div>
 
       <div class="page-header">
         <div>
-          <h1 class="page-title">Welcome back, <span id="greet-name">Raushan</span></h1>
+          <h1 class="page-title">Welcome back, <span id="greet-name">Oliver</span></h1>
           <div class="page-sub" id="greet-sub">Sunday, 10 May 2026 · 3 batches assigned</div>
         </div>
         <div style="display:flex;gap:8px">
@@ -657,9 +657,9 @@ select.field-input{cursor:pointer}
       </div>
 
       <div class="signature-strip">
-        <div class="sig-card done"><div class="sig-stage done">✓ Stage 1 · Prepared</div><div class="sig-role">Analyst</div><div class="sig-person">Raushan Prasad</div><div class="sig-meta">QC Officer</div><div class="sig-ts">14 MAY · 11:08</div></div>
-        <div class="sig-card done"><div class="sig-stage done">✓ Stage 2 · Checked</div><div class="sig-role">Reviewer</div><div class="sig-person">Ganesh Salve</div><div class="sig-meta">QC Executive</div><div class="sig-ts">14 MAY · 14:22</div></div>
-        <div class="sig-card done"><div class="sig-stage done">✓ Stage 3 · Approved</div><div class="sig-role">QA Manager</div><div class="sig-person">Vijay Patel</div><div class="sig-meta">Asst. QC Manager</div><div class="sig-ts">14 MAY · 16:55</div></div>
+        <div class="sig-card done"><div class="sig-stage done">✓ Stage 1 · Prepared</div><div class="sig-role">Analyst</div><div class="sig-person">Oliver Bennett</div><div class="sig-meta">QC Officer</div><div class="sig-ts">14 MAY · 11:08</div></div>
+        <div class="sig-card done"><div class="sig-stage done">✓ Stage 2 · Checked</div><div class="sig-role">Reviewer</div><div class="sig-person">Thomas Clarke</div><div class="sig-meta">QC Executive</div><div class="sig-ts">14 MAY · 14:22</div></div>
+        <div class="sig-card done"><div class="sig-stage done">✓ Stage 3 · Approved</div><div class="sig-role">QA Manager</div><div class="sig-person">Julian Hartley</div><div class="sig-meta">Asst. QC Manager</div><div class="sig-ts">14 MAY · 16:55</div></div>
       </div>
 
       <div class="detail-section">
@@ -722,7 +722,7 @@ select.field-input{cursor:pointer}
               <div class="detail-field"><div class="detail-field-label">Deviation</div><div class="detail-field-value mono" style="color:var(--fail)">-8.6 % below limit</div></div>
               <div class="detail-field"><div class="detail-field-label">LabWare Reference</div><div class="detail-field-value mono"><a class="lw-source" onclick="openLabWareLink('LW-TR-2801')"><span class="lw-source-icon"></span>LW-TR-2801</a></div></div>
               <div class="detail-field"><div class="detail-field-label">Instrument</div><div class="detail-field-value mono">HPLC ML_QC_080</div></div>
-              <div class="detail-field"><div class="detail-field-label">Analyst</div><div class="detail-field-value">Priya Menon</div></div>
+              <div class="detail-field"><div class="detail-field-label">Analyst</div><div class="detail-field-value">Charlotte Hayes</div></div>
               <div class="detail-field"><div class="detail-field-label">Detected At</div><div class="detail-field-value mono">09 May 2026, 16:30 IST</div></div>
             </div>
           </div>
@@ -819,7 +819,7 @@ select.field-input{cursor:pointer}
             <div class="detail-fields">
               <div class="detail-field"><div class="detail-field-label">Type</div><div class="detail-field-value">Corrective + Preventive</div></div>
               <div class="detail-field"><div class="detail-field-label">Linked Deviation</div><div class="detail-field-value mono"><a onclick="openDeviation('DEV-2026-014')" style="color:var(--brand);cursor:pointer">DEV-2026-014</a></div></div>
-              <div class="detail-field"><div class="detail-field-label">Owner</div><div class="detail-field-value">Vijay Patel</div></div>
+              <div class="detail-field"><div class="detail-field-label">Owner</div><div class="detail-field-value">Julian Hartley</div></div>
               <div class="detail-field"><div class="detail-field-label">Due Date</div><div class="detail-field-value mono">25 May 2026</div></div>
               <div class="detail-field"><div class="detail-field-label">Root Cause</div><div class="detail-field-value">Method robustness — mobile phase pH variation</div></div>
               <div class="detail-field"><div class="detail-field-label">Status</div><div class="detail-field-value"><span class="badge pending"><span class="dot"></span>In Progress</span></div></div>
@@ -831,9 +831,9 @@ select.field-input{cursor:pointer}
             <table style="border:none">
               <thead><tr><th>Action</th><th>Owner</th><th>Status</th></tr></thead>
               <tbody>
-                <tr><td>Revise mobile phase preparation SOP</td><td>Vijay P.</td><td><span class="badge pass"><span class="dot"></span>Done</span></td></tr>
-                <tr><td>Re-validate HPLC method per ICH Q2(R1)</td><td>Ganesh S.</td><td><span class="badge pending"><span class="dot"></span>In Progress</span></td></tr>
-                <tr><td>Re-train all QC analysts on revised method</td><td>Raushan P.</td><td><span class="badge muted"><span class="dot"></span>Not Started</span></td></tr>
+                <tr><td>Revise mobile phase preparation SOP</td><td>Julian P.</td><td><span class="badge pass"><span class="dot"></span>Done</span></td></tr>
+                <tr><td>Re-validate HPLC method per ICH Q2(R1)</td><td>Thomas S.</td><td><span class="badge pending"><span class="dot"></span>In Progress</span></td></tr>
+                <tr><td>Re-train all QC analysts on revised method</td><td>Oliver P.</td><td><span class="badge muted"><span class="dot"></span>Not Started</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -879,7 +879,7 @@ select.field-input{cursor:pointer}
       <div class="detail-section">
         <div class="detail-section-title">Incident Details</div>
         <div class="detail-fields">
-          <div class="detail-field"><div class="detail-field-label">Reporter</div><div class="detail-field-value">Raushan Prasad</div></div>
+          <div class="detail-field"><div class="detail-field-label">Reporter</div><div class="detail-field-value">Oliver Bennett</div></div>
           <div class="detail-field"><div class="detail-field-label">Area</div><div class="detail-field-value">QC Laboratory</div></div>
           <div class="detail-field"><div class="detail-field-label">Severity</div><div class="detail-field-value"><span class="badge pending"><span class="dot"></span>Medium</span></div></div>
           <div class="detail-field"><div class="detail-field-label">Source</div><div class="detail-field-value">LabWare auto-event</div></div>
@@ -920,7 +920,7 @@ select.field-input{cursor:pointer}
         <div class="detail-fields">
           <div class="detail-field"><div class="detail-field-label">Type</div><div class="detail-field-value">Material — Vendor Addition</div></div>
           <div class="detail-field"><div class="detail-field-label">Category</div><div class="detail-field-value"><span class="badge info"><span class="dot"></span>Minor</span></div></div>
-          <div class="detail-field"><div class="detail-field-label">Initiator</div><div class="detail-field-value">Vijay Patel</div></div>
+          <div class="detail-field"><div class="detail-field-label">Initiator</div><div class="detail-field-value">Julian Hartley</div></div>
           <div class="detail-field"><div class="detail-field-label">Status</div><div class="detail-field-value"><span class="badge pending"><span class="dot"></span>Impact Assessment</span></div></div>
         </div>
         <div style="margin-top:14px;padding:12px;background:var(--surface-2);border-radius:8px;font-size:13px;color:var(--text);line-height:1.6">
@@ -1080,9 +1080,9 @@ select.field-input{cursor:pointer}
           <tbody>
             <tr class="clickable" onclick="toast('info','LabWare Sync','Microbial result received')"><td class="mono">10:42</td><td><span class="badge info" style="font-size:10px">LW SYNC</span></td><td class="mono">LW-TR-3047</td><td>Microbial result from LabWare</td><td class="mono">system</td></tr>
             <tr class="clickable" onclick="openDeviation('DEV-2026-014')"><td class="mono">10:30</td><td><span class="badge fail" style="font-size:10px">OOS</span></td><td class="mono">M22028</td><td>OOS · DEV-2026-014 created</td><td class="mono">system</td></tr>
-            <tr class="clickable" onclick="openBatch('M22031')"><td class="mono">YESTERDAY 16:55</td><td><span class="badge pass" style="font-size:10px">APPROVE</span></td><td class="mono">M22031</td><td>Final release approved · CoA FPT/22046</td><td class="mono">vijay.p</td></tr>
-            <tr class="clickable" onclick="openBatch('M22031')"><td class="mono">YESTERDAY 14:22</td><td><span class="badge pass" style="font-size:10px">SIGN</span></td><td class="mono">ESIG 7281-B</td><td>Stage 2 (Checked) signed</td><td class="mono">ganesh.s</td></tr>
-            <tr class="clickable" onclick="openBatch('M22031')"><td class="mono">YESTERDAY 11:08</td><td><span class="badge pass" style="font-size:10px">SIGN</span></td><td class="mono">ESIG 7281-A</td><td>Stage 1 (Prepared) signed</td><td class="mono">raushan.p</td></tr>
+            <tr class="clickable" onclick="openBatch('M22031')"><td class="mono">YESTERDAY 16:55</td><td><span class="badge pass" style="font-size:10px">APPROVE</span></td><td class="mono">M22031</td><td>Final release approved · CoA FPT/22046</td><td class="mono">julian.h</td></tr>
+            <tr class="clickable" onclick="openBatch('M22031')"><td class="mono">YESTERDAY 14:22</td><td><span class="badge pass" style="font-size:10px">SIGN</span></td><td class="mono">ESIG 7281-B</td><td>Stage 2 (Checked) signed</td><td class="mono">thomas.c</td></tr>
+            <tr class="clickable" onclick="openBatch('M22031')"><td class="mono">YESTERDAY 11:08</td><td><span class="badge pass" style="font-size:10px">SIGN</span></td><td class="mono">ESIG 7281-A</td><td>Stage 1 (Prepared) signed</td><td class="mono">oliver.b</td></tr>
           </tbody>
         </table>
       </div>
@@ -1108,7 +1108,7 @@ select.field-input{cursor:pointer}
     </div>
     <div class="modal-body">
       <p style="font-size:13.5px;color:var(--text);margin-bottom:12px">In production, this opens directly in LabWare via SSO.</p>
-      <div style="background:var(--surface-2);padding:12px;border-radius:8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink);border:1px solid var(--border)">https://labware.medisol.com/lims/<span id="lw-link-id">M22031</span></div>
+      <div style="background:var(--surface-2);padding:12px;border-radius:8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink);border:1px solid var(--border)">https://labware.faxpharma.com/lims/<span id="lw-link-id">M22031</span></div>
     </div>
     <div class="modal-foot">
       <button class="btn" onclick="closeModal('labware-modal')">Cancel</button>
@@ -1184,11 +1184,11 @@ select.field-input{cursor:pointer}
 <script>
 // ============ DATA ============
 const ROLES = {
-  analyst:{name:'Raushan Prasad',short:'Raushan',title:'QC Officer · Analyst',initials:'RP'},
-  reviewer:{name:'Ganesh Salve',short:'Ganesh',title:'QC Executive · Reviewer',initials:'GS'},
-  qcm:{name:'Vijay Patel',short:'Vijay',title:'Asst. QC Manager',initials:'VP'},
-  qam:{name:'Nilesh Patil',short:'Nilesh',title:'QA Manager',initials:'NP'},
-  auditor:{name:'CDSCO Inspector',short:'Inspector',title:'Regulatory Auditor',initials:'CI'}
+  analyst:{name:'Oliver Bennett',short:'Oliver',title:'QC Officer · Analyst',initials:'OB'},
+  reviewer:{name:'Thomas Clarke',short:'Thomas',title:'QC Executive · Reviewer',initials:'TC'},
+  qcm:{name:'Julian Hartley',short:'Julian',title:'Asst. QC Manager',initials:'JH'},
+  qam:{name:'Adrian Whitmore',short:'Adrian',title:'QA Manager',initials:'AW'},
+  auditor:{name:'MHRA Inspector',short:'Inspector',title:'Regulatory Auditor',initials:'MI'}
 };
 
 const BATCHES = [
@@ -1208,19 +1208,19 @@ const DEVIATIONS = [
 ];
 
 const CAPAS = [
-  {id:'CAPA-2026-018',title:'Atorvastatin HPLC method robustness',type:'Both',source:'DEV-2026-014',owner:'Vijay Patel',due:'25 May 2026',status:'pending',statusText:'In Progress'},
-  {id:'CAPA-2026-017',title:'Operator re-training: aseptic technique',type:'Preventive',source:'Internal audit',owner:'Nilesh Patil',due:'15 Jun 2026',status:'info',statusText:'Plan Approved'},
-  {id:'CAPA-2026-016',title:'Dose counter calibration program',type:'Both',source:'CMP-2026-003',owner:'Vijay Patel',due:'10 Jul 2026',status:'info',statusText:'Effectiveness Check'}
+  {id:'CAPA-2026-018',title:'Atorvastatin HPLC method robustness',type:'Both',source:'DEV-2026-014',owner:'Julian Hartley',due:'25 May 2026',status:'pending',statusText:'In Progress'},
+  {id:'CAPA-2026-017',title:'Operator re-training: aseptic technique',type:'Preventive',source:'Internal audit',owner:'Adrian Whitmore',due:'15 Jun 2026',status:'info',statusText:'Plan Approved'},
+  {id:'CAPA-2026-016',title:'Dose counter calibration program',type:'Both',source:'CMP-2026-003',owner:'Julian Hartley',due:'10 Jul 2026',status:'info',statusText:'Effectiveness Check'}
 ];
 
 const INCIDENTS = [
-  {id:'INC-2026-008',title:'HPLC System Suitability Failure',area:'QC Lab',severity:'Medium',reporter:'Raushan Prasad',date:'10 May 2026',status:'pending',statusText:'Open'},
-  {id:'INC-2026-007',title:'Minor temperature excursion · Cold room 2',area:'Production',severity:'Low',reporter:'Ganesh Salve',date:'08 May 2026',status:'pass',statusText:'Closed'}
+  {id:'INC-2026-008',title:'HPLC System Suitability Failure',area:'QC Lab',severity:'Medium',reporter:'Oliver Bennett',date:'10 May 2026',status:'pending',statusText:'Open'},
+  {id:'INC-2026-007',title:'Minor temperature excursion · Cold room 2',area:'Production',severity:'Low',reporter:'Thomas Clarke',date:'08 May 2026',status:'pass',statusText:'Closed'}
 ];
 
 const CHANGE_CONTROLS = [
-  {id:'CC-2026-022',title:'Budesonide vendor qualification expansion',type:'Material',category:'Minor',initiator:'Vijay Patel',status:'pending',statusText:'Impact Assessment'},
-  {id:'CC-2026-021',title:'HPLC method update for Atorvastatin',type:'Method',category:'Major',initiator:'Nilesh Patil',status:'info',statusText:'Review'}
+  {id:'CC-2026-022',title:'Budesonide vendor qualification expansion',type:'Material',category:'Minor',initiator:'Julian Hartley',status:'pending',statusText:'Impact Assessment'},
+  {id:'CC-2026-021',title:'HPLC method update for Atorvastatin',type:'Method',category:'Major',initiator:'Adrian Whitmore',status:'info',statusText:'Review'}
 ];
 
 const COMPLAINTS = [
@@ -1299,8 +1299,8 @@ function login(role){
     document.getElementById('obs-fab').style.display = 'none';
     if((role==='qam'||role==='qcm') && auditorActive){
       setTimeout(()=>{
-        addNotification({type:'auditor',title:'Regulatory Inspector signed in',msg:'CDSCO Inspector R. Kumar · IP 121.x.x.x',target:{type:'observations'}});
-        toast('auditor','🚨 Regulatory Inspector signed in','CDSCO Inspector · Click bell to view',6000);
+        addNotification({type:'auditor',title:'Regulatory Inspector signed in',msg:'MHRA Inspector J. Fairfax · IP 121.x.x.x',target:{type:'observations'}});
+        toast('auditor','🚨 Regulatory Inspector signed in','MHRA Inspector · Click bell to view',6000);
       },600);
     }
   }
@@ -1418,7 +1418,7 @@ function goto(id, btn){
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   if(btn) btn.classList.add('active');
   const titles = {dashboard:'Dashboard',batches:'Batches','coa-list':'Certificates',deviations:'Deviations',capa:'CAPA',incident:'Incidents','change-control':'Change Control',complaint:'Complaints',recall:'Recall',materials:'Materials',vendors:'Vendors',integrations:'Integrations',observations:'Auditor Observations',audit:'Audit Trail'};
-  document.getElementById('bc').innerHTML = `<a class="crumb-link" onclick="goto('dashboard',document.querySelector('[data-screen=dashboard]'))">Medisol</a><span class="sep">/</span><span class="current">${titles[id]||id}</span>`;
+  document.getElementById('bc').innerHTML = `<a class="crumb-link" onclick="goto('dashboard',document.querySelector('[data-screen=dashboard]'))">Fax Pharma</a><span class="sep">/</span><span class="current">${titles[id]||id}</span>`;
   window.scrollTo({top:0,behavior:'smooth'});
 }
 
@@ -1461,7 +1461,7 @@ function openBatch(id){
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   document.querySelector('[data-screen=batches]').classList.add('active');
   setBreadcrumb([
-    {label:'Medisol',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
+    {label:'Fax Pharma',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
     {label:'Batches',action:"goto('batches',document.querySelector('[data-screen=batches]'))"},
     {label:`Batch · ${b.id}`}
   ]);
@@ -1489,7 +1489,7 @@ function openDeviation(id){
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   document.querySelector('[data-screen=deviations]').classList.add('active');
   setBreadcrumb([
-    {label:'Medisol',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
+    {label:'Fax Pharma',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
     {label:'Deviations',action:"goto('deviations',document.querySelector('[data-screen=deviations]'))"},
     {label:id}
   ]);
@@ -1507,7 +1507,7 @@ function openCAPA(id){
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   document.querySelector('[data-screen=capa]').classList.add('active');
   setBreadcrumb([
-    {label:'Medisol',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
+    {label:'Fax Pharma',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
     {label:'CAPA',action:"goto('capa',document.querySelector('[data-screen=capa]'))"},
     {label:c.id}
   ]);
@@ -1525,7 +1525,7 @@ function openIncident(id){
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   document.querySelector('[data-screen=incident]').classList.add('active');
   setBreadcrumb([
-    {label:'Medisol',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
+    {label:'Fax Pharma',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
     {label:'Incidents',action:"goto('incident',document.querySelector('[data-screen=incident]'))"},
     {label:i.id}
   ]);
@@ -1543,7 +1543,7 @@ function openChangeControl(id){
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   document.querySelector('[data-screen=change-control]').classList.add('active');
   setBreadcrumb([
-    {label:'Medisol',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
+    {label:'Fax Pharma',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
     {label:'Change Control',action:"goto('change-control',document.querySelector('[data-screen=change-control]'))"},
     {label:c.id}
   ]);
@@ -1560,7 +1560,7 @@ function openComplaint(id){
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
   document.querySelector('[data-screen=complaint]').classList.add('active');
   setBreadcrumb([
-    {label:'Medisol',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
+    {label:'Fax Pharma',action:"goto('dashboard',document.querySelector('[data-screen=dashboard]'))"},
     {label:'Complaints',action:"goto('complaint',document.querySelector('[data-screen=complaint]'))"},
     {label:c.id}
   ]);
@@ -1694,15 +1694,15 @@ function renderCoAs(){
 function renderObservations(){
   const c = document.getElementById('obs-container');
   if(observations.length===0){
-    c.innerHTML = `<div class="detail-section" style="text-align:center;padding:48px"><div style="font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px">No observations yet</div><div style="font-size:13.5px;color:var(--text-2)">Sign in as <strong>CDSCO Inspector</strong> to log observations</div></div>`;
+    c.innerHTML = `<div class="detail-section" style="text-align:center;padding:48px"><div style="font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px">No observations yet</div><div style="font-size:13.5px;color:var(--text-2)">Sign in as <strong>MHRA Inspector</strong> to log observations</div></div>`;
     return;
   }
   c.innerHTML = observations.map(o=>{
     const ctx = o.target.split(':')[1] || 'General';
     return `<div class="observation-card new">
       <div class="observation-head">
-        <div class="observation-author"><div class="av">RK</div>
-          <div><div class="observation-author-name">CDSCO Inspector · R. Kumar</div><div class="observation-author-role">Regulatory Auditor</div></div>
+        <div class="observation-author"><div class="av">JF</div>
+          <div><div class="observation-author-name">MHRA Inspector · J. Fairfax</div><div class="observation-author-role">Regulatory Auditor</div></div>
         </div>
         <div class="observation-meta">${o.time}</div>
       </div>
